@@ -1,6 +1,6 @@
 # Henry Fagundes
 
-Software engineering intern and Systems Analysis and Development undergraduate at IFBA, Brazil.
+Software Engineering Intern and Systems Analysis and Development undergraduate at IFBA, Brazil.
 
 Interested in backend engineering, distributed systems, and building reliable software.
 
